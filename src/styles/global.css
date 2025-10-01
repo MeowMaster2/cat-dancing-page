@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  overflow: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  body {
+    overflow-y: auto;
+  }
+
+  .controls-container .title {
+    font-size: 2rem;
+  }
+
+  .control-button {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+
+  .dancing-cat {
+    width: 180px;
+    height: 180px;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .controls-container .title {
+    font-size: 1.5rem;
+  }
+
+  .control-button {
+    padding: 10px 25px;
+    font-size: 0.9rem;
+  }
+
+  .dancing-cat {
+    width: 150px;
+    height: 150px;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  .dancing-cat-container {
+    padding: 20px;
+  }
+
+  .controls-container {
+    padding: 15px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .controls-container .title {
+    font-size: 3.5rem;
+  }
+
+  .dancing-cat {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .dancing-cat.animate {
+    animation: none;
+  }
+
+  .title {
+    animation: none;
+  }
+}
+
+/* Touch device optimization */
+@media (hover: none) and (pointer: coarse) {
+  .control-button:hover {
+    transform: none;
+  }
+
+  .control-button:active {
+    transform: scale(0.95);
+  }
+}

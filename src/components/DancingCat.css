@@ -1,0 +1,30 @@
+@import '../styles/animations.css';
+
+.dancing-cat-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.dancing-cat {
+  width: 250px;
+  height: 250px;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
+}
+
+.dancing-cat.animate {
+  animation: dance 2s ease-in-out infinite;
+}
+
+.dancing-cat:hover {
+  transform: scale(1.05);
+}
+
+/* GPU acceleration for better performance */
+.dancing-cat {
+  will-change: transform;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
